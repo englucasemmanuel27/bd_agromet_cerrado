@@ -1,0 +1,32 @@
+[
+  {
+    "codigo": "A907",
+    "nome": "RONDONOPOLIS",
+    "id_municipio": 1,
+    "latitude": -16.4625,
+    "longitude": -54.58027777,
+    "altitude_m": 289.88,
+    "data_fundacao": "2003-11-17",
+    "tipo": "Automática"
+  },
+  {
+    "codigo": "A009",
+    "nome": "PALMAS",
+    "id_municipio": 2,
+    "latitude": -10.14777777,
+    "longitude": -48.31444444,
+    "altitude_m": 267.0,
+    "data_fundacao": "2004-12-17",
+    "tipo": "Automática"
+  },
+  {
+    "codigo": "A020",
+    "nome": "PEDRO AFONSO",
+    "id_municipio": 3,
+    "latitude": -8.9686111,
+    "longitude": -48.17722221,
+    "altitude_m": 189.71,
+    "data_fundacao": "2007-01-23",
+    "tipo": "Automática"
+  }
+]

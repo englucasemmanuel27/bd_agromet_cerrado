@@ -1,0 +1,16 @@
+[
+  {
+    "id_fonte": 1,
+    "sigla": "INMET",
+    "nome": "Instituto Nacional de Meteorologia - estações automáticas (BDMEP)",
+    "tipo": "Estação de superfície",
+    "resolucao": "Pontual"
+  },
+  {
+    "id_fonte": 2,
+    "sigla": "CHIRPS",
+    "nome": "Climate Hazards Group InfraRed Precipitation with Station data v2.0",
+    "tipo": "Satélite + estações",
+    "resolucao": "0,05° (~5,5 km)"
+  }
+]
